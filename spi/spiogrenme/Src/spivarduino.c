@@ -60,7 +60,7 @@ void GPIO_ButtonInit(void)
 }
 
 int main(){
-	char datatosend [] = "Hasan2SalakOsman4";
+	char datatosend [] = "DENEME123";
 	GPIO_ButtonInit();
 	SPI2_GPIO_Inits();
 	SPI2_Inits();
