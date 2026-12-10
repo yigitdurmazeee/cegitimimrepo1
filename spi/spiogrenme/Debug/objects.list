@@ -1,0 +1,6 @@
+"./Src/spivarduino.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32g431rbtx.o"
+"./drivers/src/stm32g431rbxx_gpio_driver.o"
+"./drivers/src/stm32g431rbxx_spi_driver.o"

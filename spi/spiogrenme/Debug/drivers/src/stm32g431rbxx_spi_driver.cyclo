@@ -1,0 +1,12 @@
+../drivers/src/stm32g431rbxx_spi_driver.c:12:6:SPI_PeriClockControl	8
+../drivers/src/stm32g431rbxx_spi_driver.c:31:6:SPI_Init	5
+../drivers/src/stm32g431rbxx_spi_driver.c:87:6:SPI_DeInit	4
+../drivers/src/stm32g431rbxx_spi_driver.c:97:9:SPI_GetFlagStatus	2
+../drivers/src/stm32g431rbxx_spi_driver.c:107:6:SPI_SendData	4
+../drivers/src/stm32g431rbxx_spi_driver.c:138:6:SPI_ReceiveData	4
+../drivers/src/stm32g431rbxx_spi_driver.c:165:6:SPI_PeripheralControl	3
+../drivers/src/stm32g431rbxx_spi_driver.c:182:6:SPI_SSIConfig	2
+../drivers/src/stm32g431rbxx_spi_driver.c:193:6:SPI_SSOEConfig	2
+../drivers/src/stm32g431rbxx_spi_driver.c:204:6:SPI_IRQInterruptConfig	16
+../drivers/src/stm32g431rbxx_spi_driver.c:222:6:SPI_IRQPriorityConfig	1
+../drivers/src/stm32g431rbxx_spi_driver.c:232:6:SPI_IRQHandling	1
