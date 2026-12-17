@@ -6,6 +6,8 @@
 #define NACK         0x5A
 #define MAX_DENEME   3
 
+void delay(uint32_t bekle);
+
 uint8_t SPI2_PaketGonder(uint8_t *data, uint8_t len)
 {
     // 1. Checksum hesapla
@@ -69,7 +71,7 @@ void SPI2_GPIO_Inits(void){
 }
 
 
-void SPI2_Inits()
+void SPI2_Inits(void)
 {
 	SPI_Handle_t SPI2Handler = {0};
 	SPI2Handler.pSPIx = SPI2;
